@@ -5,6 +5,8 @@
 
 [Program Repo - CV](https://github.com/DS-XL/CV_2022_cohort1)
 
+[Program Information Folder](https://drive.google.com/drive/u/2/folders/1DfrxzSr7g1louOgB74k57313OzqvW58P)
+
 # Self Introduction (20 mins)
 [Student Information Sheet](https://docs.google.com/spreadsheets/d/1d7xzj4SXh82Qn-IreDi_Xe8hrcvtOsP5Lz5S1G2eYLM/edit#gid=0)
 
