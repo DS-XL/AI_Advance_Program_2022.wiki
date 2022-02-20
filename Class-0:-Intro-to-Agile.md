@@ -1,7 +1,7 @@
-# Class Intro
+# Class Introduction
 
 
-# Self Intro
+# Self Introduction
 
 
 # Introduction to Agile:
