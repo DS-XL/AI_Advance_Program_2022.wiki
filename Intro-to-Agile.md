@@ -1,1 +1,0 @@
-Agile in a nutshell 
