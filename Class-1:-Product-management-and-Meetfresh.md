@@ -8,7 +8,7 @@
 
 [Meetfresh website](https://meetfresh.us/)
 
-[Meetfresh 鲜芋仙 founder interview](https://www.youtube.com/watch?v=QDVKCEmBZk4）
+[Meetfresh 鲜芋仙 founder interview](https://www.youtube.com/watch?v=QDVKCEmBZk4)
 
 ### Have a look at the different reactions to Meetfresh based on location/culture
 
