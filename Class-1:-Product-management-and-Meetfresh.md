@@ -28,6 +28,23 @@
 
 [老虎堂、鮮芋仙、食芋堂都出湯圓啦] (https://www.youtube.com/watch?v=LQUMBmxVxK8)
 
+### Social media
+
+[Twiter] （https://twitter.com/search?q=meetfresh&src=typed_query）
+
+[Facebook] (https://www.facebook.com/search/top?q=meetfresh)
+
+### Explore more to get to know the business better
+
+
+## Recommendation system
+
+Potential user: After understanding the business, who do you think can benefit from a recommendation system?
+
+What can be recommended: After understanding the business, what do you think can be recommended to a potential user?
+
+How do you plan to find out? How to validate your idea? We will introduce the need-finding process in the following classes. 
+
 
 
 
