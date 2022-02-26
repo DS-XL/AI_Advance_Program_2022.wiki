@@ -2,6 +2,8 @@
 
 # Meetfresh project introduction
 
+[Class video - Watch it first](https://youtu.be/6H3mnJMQyrE)
+
 ## Get to know the business
 
 ### General information about Meetfresh
