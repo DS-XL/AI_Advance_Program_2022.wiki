@@ -5,11 +5,11 @@ Welcome to the AI_Advance_Program_2022 wiki!
 | ------------ | ---- | --------- | -------- | ----------------------------------------------------------------------------------------------------- | ----------------------------------- |
 | 0            | 2/20 | Online    | Exercise | Intro to the class contents, format, tools. Sign up for groups and define roles and responsibilities. | Tara                                |
 |              |      | Online    | Lecture  | Intro to agile                                                                                        | Tara                                |
-| 1            | 2/27 | Recording | Lecture  | Product management and design intro                                                                   | Jack                                |
+| 1            | 2/27 | Online | Lecture  | Product management and design intro                                                                   | Jack                                |
 |              |      | Recording | Project  | Meetfresh recommender project intro                                                                   | Tara                                |
 | 2            | 3/6  | Recording | Lecture  | Intro to recommender system                                                                           | Hunter                              |
-|              |      | Recording | Lecture  | Intro to NLP                                                                                          | Lucy                                |
-| 3            | 3/13 | Recording | Lecture  | CV basics                                                                                             | Emma                                |
+|              |      | Recording | Lecture  | CV basics                                                                                         | Emma                             |
+| 3            | 3/13 | Recording | Lecture  | Intro to NLP                                                                                           | Lucy                             |
 |              |      | Recording | Lecture  | Intro to discovery                                                                                    | Tara                                |
 | 3            | 3/20 | Recording | Lecture  | Intro to brainstorming and paper prototype                                                            | Tara                                |
 |              |      | Online    | Project  | Meetfresh recommender project report: discovery                                                       | Tara                                |
