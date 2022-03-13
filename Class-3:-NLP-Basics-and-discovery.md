@@ -13,14 +13,17 @@ Please watch these two parts of the [Human-Computer Interaction Class](https://c
 1. Hacks and workarounds
 1. Apprenticeship and ethnography
 1. Interviews and focus group 
+1. Think aloud
+1. Post-event protocol 
 
-[An example of my past report - need-finding planning](https://medium.com/@dsxl4aiml/design-thinking-for-data-scientists-need-finding-planning-6ee79b5d7079?sk=3ac080f7c44752d6a8b0e15b6c4e3fd5)
-
-[An example of my past reports - need-finding results](https://medium.com/@dsxl4aiml/design-thinking-for-data-scientists-need-finding-e5402a584a9?sk=5c6be2686bc1f9dd9fa65021e7a7dcbb)
 
 
 ## Homework:
 The first half of the next class is to discuss your report on the need-finding activity. Please be ready with your report. 
+1. Form a plan. Before any need-finding activity, it is important to form a plan first. It is not only important for the finding process itself but also helps avoid bias. [An example of my past report - need-finding planning](https://medium.com/@dsxl4aiml/design-thinking-for-data-scientists-need-finding-planning-6ee79b5d7079?sk=3ac080f7c44752d6a8b0e15b6c4e3fd5)
+1. Conduct the need-finding. Please make sure to include 3 types of need-finding activities. You need to conduct user interviews. The rest 2 types of need-finding can be chosen freely. [An example of my past reports - need-finding results](https://medium.com/@dsxl4aiml/design-thinking-for-data-scientists-need-finding-e5402a584a9?sk=5c6be2686bc1f9dd9fa65021e7a7dcbb)
+[How to do a research interview](https://www.youtube.com/watch?v=9t-_hYjAKww)
+[How To Conduct User Interviews Like A Pro (UX Design)](https://www.youtube.com/watch?v=5tVbFfGDQCk)
 
 
 
