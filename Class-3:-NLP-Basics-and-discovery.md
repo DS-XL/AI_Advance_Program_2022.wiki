@@ -4,6 +4,7 @@
 
 ## Prepareation:
 Please watch these two parts of the [Human-Computer Interaction Class](https://classroom.udacity.com/courses/ud400) class on Udacity.
+![image](https://user-images.githubusercontent.com/66924446/158042484-2c12e13a-6688-4dd8-a99e-2b85acfdb2ab.png)
 ![image](https://user-images.githubusercontent.com/66924446/92816398-1f56b000-f38b-11ea-8ec0-03be0305f519.png)
 
 ## Need finding
