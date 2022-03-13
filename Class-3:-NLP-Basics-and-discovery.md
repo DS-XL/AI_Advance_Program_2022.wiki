@@ -31,10 +31,10 @@ The first half of the next class is to discuss your report on the need-finding a
 
 1. Please upload your report to [this folder](https://github.com/DS-XL/Recommender_2022_cohort1/tree/main/need_finding_report) and create a pull request. 
 
-- Step 1: Make a branch of your group number
-- Step 2: Find the folder of your group in your group branch
-- Step 3: Upload your report
-- Step 4: Create a pull request to main branch
+    - Step 1: Make a branch of your group number
+    - Step 2: Find the folder of your group in your group branch
+    - Step 3: Upload your report
+    - Step 4: Create a pull request to main branch
 
 
 
