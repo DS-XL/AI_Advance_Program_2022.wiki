@@ -1,4 +1,6 @@
 # Intro to brainstorming, low fidelity prototyping, and evaluation
+[Class video to watch](https://youtu.be/HBgGoJ565ls)
+
 [My past reports for your references](https://dsxl4aiml.medium.com/design-thinking-for-data-scientists-brainstorming-solution-design-and-prototyping-815646ad15ec)
 
 ## Foundational materials:
