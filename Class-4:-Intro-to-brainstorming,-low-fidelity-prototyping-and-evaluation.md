@@ -4,7 +4,7 @@
 [Human-Computer Interaction Class](https://classroom.udacity.com/courses/ud400) class on Udacity.
 
 ## Design Alternatives through brainstorming
-*Individual brain storming*
+<b>Individual brain storming</b>
 
 
 ## Homework:
