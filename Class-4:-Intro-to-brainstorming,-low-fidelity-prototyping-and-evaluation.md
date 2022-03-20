@@ -1,4 +1,5 @@
 # Intro to brainstorming, low fidelity prototyping, and evaluation
+[My past reports for your references](https://dsxl4aiml.medium.com/design-thinking-for-data-scientists-brainstorming-solution-design-and-prototyping-815646ad15ec)
 
 ## Foundational materials:
 [Human-Computer Interaction Class](https://classroom.udacity.com/courses/ud400) class on Udacity.
@@ -16,8 +17,6 @@ Group brainstorming, while very productive and necessary in many cases, has many
 ```
 
 Because of these challenges, in our projects, please start with individual brainstorming then move on to group brainstorming and discussion. 
-
-[My past reports to show you individual brainstorming output](https://dsxl4aiml.medium.com/design-thinking-for-data-scientists-brainstorming-solution-design-and-prototyping-815646ad15ec)
 
 ## Low fidelity prototypes
 Low fidelity prototypes are very important for efficiently finding the right direction of the solution. In technical talent driven projects, it often happens that prototyping efforts directly jump to coding practice, which is very costly before figuring out the user value and design. In addition, the investment in coding the prototype will skew the team's judgment on the right solution. The team often falls into the trap of "sunk cost". Thus, it is strongly encouraged for projects, especially the user-facing ones, to start with low fidelity prototypes and high fidelity prototypes then progress to coding. 
@@ -57,18 +56,7 @@ Qualitative evaluation is similar to methods of need-findings, such as:
 1. Perform the individual brainstorming
     ![image](https://user-images.githubusercontent.com/66924446/159152476-d5a6037e-00b7-4293-92ab-791a68879f00.png)
 
-
-
-```Content: 
-* domain brainstorming (individual list, reasoning and group final decision)
-* 3 need-finding approach. records and results of each.
-* design alternative results using brainstorming. (individual list, reasoning and group final decision)
-* conclusion and next step. 
-```
-
-# Class Content:
-1. Share the results of the need-finding
-1. Understand the major low fidelity prototyping approaches
-1. Choose 3 prototype approaches for your project
-1. Understand the major evaluation approaches
-1. Choose 3 evaluation approaches for your project
+1. Perform group brainstorming and decide on an idea to pursue low fidelity prototyping.
+1. Create 3 low fidelity prototypes using one or more prototyping methods. 
+1. perform user interviews to gather feedback on the prototypes and modify accordingly.
+1. congratulations! Now you have a good idea and a potential solution to pursue! We will start on the technical journey in the next class!  
