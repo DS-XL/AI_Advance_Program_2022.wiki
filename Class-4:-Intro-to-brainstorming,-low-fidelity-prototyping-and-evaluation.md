@@ -33,7 +33,14 @@ Types of low fidelity prototypes:
 Below is an example of a paper prototype. The UI is simply drawn on paper and the drawing can be changed in realtime based on user feedback during interviews later. 
 ![image](https://user-images.githubusercontent.com/66924446/159152936-a345b0a2-463e-4a9b-bd8e-c412ffa8aceb.png)
 
-
+## Prototype evaluation
+There is qualitative, semi qualitative, and quantitative evaluation method. A typical semi-quantitative evaluation is a survey. Typical quantitative evaluation methods include A/B(C) testing, multiarm-bandit, etc. 
+Qualitative evaluation is similar to methods of need-findings, such as:
+```
+* Interviews and focus group 
+* Think aloud
+* Post-event protocol 
+```
 
 
 ## Homework:
