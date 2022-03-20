@@ -1,4 +1,5 @@
 Welcome to the AI_Advance_Program_2022 wiki!
+
 | Date | Media                | Type     | Content                                                                                               | Speaker                             | Notes                                                                                            |  |
 | ---- | -------------------- | -------- | ----------------------------------------------------------------------------------------------------- | ----------------------------------- | ------------------------------------------------------------------------------------------------ |  |
 | 2/20 | Online               | Exercise | Intro to the class contents, format, tools. Sign up for groups and define roles and responsibilities. | Tara                                | Emma will join for a brief intro                                                                 |  |
