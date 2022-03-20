@@ -20,6 +20,19 @@ Because of these challenges, in our projects, please start with individual brain
 [My past reports to show you individual brainstorming output](https://dsxl4aiml.medium.com/design-thinking-for-data-scientists-brainstorming-solution-design-and-prototyping-815646ad15ec)
 
 ## Low fidelity prototypes
+Low fidelity prototypes are very important for efficiently finding the right direction of the solution. In technical talent driven projects, it often happens that prototyping efforts directly jump to coding practice, which is very costly before figuring out the user value and design. In addition, the investment in coding the prototype will skew the team's judgment on the right solution. The team often falls into the trap of "sunk cost". Thus, it is strongly encouraged for projects, especially the user-facing ones, to start with low fidelity prototypes and high fidelity prototypes then progress to coding. 
+Low fidelity prototypes are sometimes even ignored in many companies' product and design communities, whereas they serve very important and powerful functions. At work, as technical talents, you will often get exposure to high fidelity prototypes such as "wireframe". You will rarely see the low fidelity prototyping process. So here, let's get to know them more and practice ourselves. 
+
+Types of low fidelity prototypes:
+```
+* Verbal prototype
+* Paper prototype
+* Wizard of oz
+```
+
+Below is an example of a paper prototype. The UI is simply drawn on paper and the drawing can be changed in realtime based on user feedback during interviews later. 
+![image](https://user-images.githubusercontent.com/66924446/159152936-a345b0a2-463e-4a9b-bd8e-c412ffa8aceb.png)
+
 
 
 
