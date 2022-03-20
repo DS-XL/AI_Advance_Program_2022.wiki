@@ -60,5 +60,5 @@ Qualitative evaluation is similar to methods of need-findings, such as:
 
 1. Perform group brainstorming and decide on an idea to pursue low fidelity prototyping.
 1. Create 3 low fidelity prototypes using one or more prototyping methods. 
-1. perform user interviews to gather feedback on the prototypes and modify accordingly.
-1. congratulations! Now you have a good idea and a potential solution to pursue! We will start on the technical journey in the next class!  
+1. Perform user interviews to gather feedback on the prototypes and modify them accordingly.
+1. Congratulations! Now you have a good idea and a potential solution to pursue! We will start on the technical journey in the next class!  
