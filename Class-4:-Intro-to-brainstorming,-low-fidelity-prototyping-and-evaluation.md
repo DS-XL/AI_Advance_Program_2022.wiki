@@ -4,7 +4,20 @@
 [Human-Computer Interaction Class](https://classroom.udacity.com/courses/ud400) class on Udacity.
 
 ## Design Alternatives through brainstorming
-<b>Individual brain storming</b>
+<b>Individual vs. Group brain storming</b>
+The goal of brainstorming is to generate a lot of ideas and later on select and further develop the best ideas or form a new idea based on these ideas. Research showed that it is better to start with individual brainstorming to achieve the best design result. This sequence can increase creativity, productivity and reduce bias. 
+Group brainstorming, while very productive and necessary in many cases, has many challenges and influences on the participants. To list a few:
+1. Social loafing: a tendency to put in fewer efforts in a group than working alone. 
+1. Conformity: a tendency to agree and follow the group's reasoning and ideas.
+1. Production blocking: a tendency of someone to block others in discussion.
+1. Power dynamics: a tendency to defer to more senior individuals and/or overpower the less senior ones. 
+
+Because of these challenges, in our projects, please start with individual brainstorming then move on to group brainstorming and discussion. 
+
+[My past reports to show you individual brainstorming output](https://dsxl4aiml.medium.com/design-thinking-for-data-scientists-brainstorming-solution-design-and-prototyping-815646ad15ec)
+
+## Low fidelity prototypes
+
 
 
 ## Homework:
