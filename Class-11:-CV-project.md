@@ -1,4 +1,5 @@
 ## CV contents
+[repo](https://github.com/DS-XL/CV_2022_cohort1)
 
 ### CV advanced course 
 [Terry: real-world interview questions and answers](https://drive.google.com/file/d/1tg5JfCKq1xDxpUqV1iXLimDPsccGUH5k/view?usp=sharing)
