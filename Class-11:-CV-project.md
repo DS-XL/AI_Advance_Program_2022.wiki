@@ -1,5 +1,11 @@
 ## CV contents
 [Repo](https://github.com/DS-XL/CV_2022_cohort1)
+Each group will document the final artifacts:
+1. Stage gate report
+1. Final report
+1. Codebase
+1. Presentation slides
+
 
 ### CV advanced course 
 [Terry: real-world interview questions and answers](https://drive.google.com/file/d/1tg5JfCKq1xDxpUqV1iXLimDPsccGUH5k/view?usp=sharing)
@@ -47,10 +53,11 @@ The highest score can be 12pt, the lowest score can be 4pt. And others in betwee
     2) Storyline: engaging, clear, logical, etc. 
     3) Solution: how well it addresses the problem, impact, quality (best fit, robust, comprehensive evaluation), etc. 
     4) Q&A: communication, the capability of answering the questions of the presentation, etc.
+    5) Codebase: readability, structure, etc. 
 
 1. A final score is going to be decided:
-Ranking #1: 5pt; #2: 3pt; #3&4: 1pt for each dimensions
-The highest score can be 20pt, the lowest score can be 4pt. And others in between.
+Ranking #1: 3pt; #2: 2pt; #3&4: 1pt for each dimensions. Complete github submission will get extra 5pt. 
+The highest score can be 20pt, the lowest score can be 5pt. And others in between.
 
 ### Final evaluation
 1. The stage-gate pts and the final presentation pts are going to be added together as the total pts. 
