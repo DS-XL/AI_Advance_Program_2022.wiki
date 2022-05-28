@@ -10,6 +10,8 @@
 
 [Face verification](https://github.com/DS-XL/cv_materials/wiki/Face-verification)
 
+[Yolov4](https://www.youtube.com/watch?v=mmj3nxGT2YQ&t=2s)
+
 ### Triplet loss paper walkthrough
 [Video]()
 
