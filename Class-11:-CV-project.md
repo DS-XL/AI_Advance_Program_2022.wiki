@@ -19,5 +19,6 @@
 ### Previous class project sharing
 @yubai @runhan
 
-
+### Meetfresh industry data for product recognition
+[Foler](https://drive.google.com/drive/u/2/folders/13ofl7SvxT2RJg9pYieMtLebiecWBKpZI)
  
