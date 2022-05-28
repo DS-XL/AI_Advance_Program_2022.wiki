@@ -3,6 +3,8 @@
 ### CV advanced course 
 [Terry: real-world interview questions and answers](https://drive.google.com/file/d/1tg5JfCKq1xDxpUqV1iXLimDPsccGUH5k/view?usp=sharing)
 
+[Yolov4](https://www.youtube.com/watch?v=mmj3nxGT2YQ&t=2s)
+
 ### Previous year's materials
 [Simple CNN](https://github.com/DS-XL/cv_materials/wiki/Simple-CNN)
 
@@ -10,7 +12,6 @@
 
 [Face verification](https://github.com/DS-XL/cv_materials/wiki/Face-verification)
 
-[Yolov4](https://www.youtube.com/watch?v=mmj3nxGT2YQ&t=2s)
 
 ### Triplet loss paper walkthrough
 [Video]()
