@@ -26,10 +26,10 @@
 1. Each group will have 30 mins for the stage-gate. The first 10-15 mins are spent reading and commenting. The following 10 mins are for Q&A. 
 
 1. A ranking is going to be provided to each group report， on the following dimensions:
-1) Writing: ease to read, logic flow, etc. 
-2) Quality of the ideas: novelty, impact, etc. 
-3) Design: feasibility, how well it addresses the problem, etc. 
-4) Q&A: communication, the capability of answering the questions of the reports, etc. 
+    1) Writing: ease to read, logic flow, etc. 
+    2) Quality of the ideas: novelty, impact, etc. 
+    3) Design: feasibility, how well it addresses the problem, etc. 
+    4) Q&A: communication, the capability of answering the questions of the reports, etc. 
 
 1. A final score is going to be decided:
 Ranking #1: 3pt; #2: 2pt; #3&4: 1pt for each dimensions
@@ -43,10 +43,10 @@ The highest score can be 12pt, the lowest score can be 4pt. And others in betwee
 1. Slides deck + complete the report
 
 1. A ranking is going to be provided to each group report， on the following dimensions:
-1) Slides: ease to read, completeness, etc. 
-2) Storyline: engaging, clear, logical, etc. 
-3) Solution: how well it addresses the problem, impact, quality (best fit, robust, comprehensive evaluation), etc. 
-4) Q&A: communication, the capability of answering the questions of the presentation, etc.
+    1) Slides: ease to read, completeness, etc. 
+    2) Storyline: engaging, clear, logical, etc. 
+    3) Solution: how well it addresses the problem, impact, quality (best fit, robust, comprehensive evaluation), etc. 
+    4) Q&A: communication, the capability of answering the questions of the presentation, etc.
 
 1. A final score is going to be decided:
 Ranking #1: 5pt; #2: 3pt; #3&4: 1pt for each dimensions
