@@ -21,7 +21,7 @@ Each group will document the final artifacts:
 
 
 ### Triplet loss paper walkthrough
-[Video]()
+Video[]()
 
 ### Previous class project sharing
 @yubai @runhan
