@@ -48,7 +48,7 @@ The highest score can be 12pt, the lowest score can be 4pt. And others in betwee
 ### Final presentation
 1. Slides deck + complete the report
 
-1. A ranking is going to be provided to each group report， on the following dimensions:
+1. A ranking is going to be provided to each group presentation， on the following dimensions:
     1) Slides: ease to read, completeness, etc. 
     2) Storyline: engaging, clear, logical, etc. 
     3) Solution: how well it addresses the problem, impact, quality (best fit, robust, comprehensive evaluation), etc. 
