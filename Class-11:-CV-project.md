@@ -23,7 +23,7 @@ Each group will document the final artifacts:
 ### Triplet loss paper walkthrough
 Paper [link](https://arxiv.org/abs/1503.03832)
 
-Video[to be uploaded]()
+Video [Microsoft Paper Review](https://youtu.be/w--c0qG9MCc)
 
 ### Previous class project sharing
 @yubai @runhan
