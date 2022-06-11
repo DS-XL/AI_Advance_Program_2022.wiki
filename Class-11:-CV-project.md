@@ -28,6 +28,8 @@ Video [Microsoft Paper Review](https://youtu.be/w--c0qG9MCc)
 ### Previous class project sharing
 @yubai @runhan
 
+Project repo: https://github.com/DS-XL/Pet-Face-Deep-Recognition
+
 ### Stage gate: problem definition and design solution
 1. Please write the report with the template structure[Report folder](https://drive.google.com/drive/u/2/folders/121krwEhSHKkiEdLxvQXHgIOibm7DU96H)
 
